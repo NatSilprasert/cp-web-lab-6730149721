@@ -16,6 +16,7 @@ export function GreetForm() {
   const [status, setStatus] = useState<"idle" | "loading" | "error">("idle");
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+    // hello
     event.preventDefault();
     setStatus("loading");
     setMessage(null);
