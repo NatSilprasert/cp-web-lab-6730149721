@@ -35,4 +35,6 @@ func TestBuildAppService(t *testing.T) {
 	require.NotNil(t, appService)
 	require.Equal(t, "ok", appService.Healthz())
 	require.Equal(t, "ok -> foo bar", appService.FooBar())
+	require.Equal(t, "Hello, World!", appService.Greet(""))
+	require.Equal(t, "Hello, Alice!", appService.Greet("Alice"))
 }
